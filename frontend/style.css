@@ -1,0 +1,113 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f7fb;
+
+    margin: 0;
+
+    padding: 40px;
+}
+
+
+.container {
+
+    max-width: 800px;
+
+    margin: auto;
+
+}
+
+
+h1 {
+
+    text-align: center;
+
+    color: #1565c0;
+
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    color: #555;
+
+}
+
+
+.upload-card,
+.result-card {
+
+    background: white;
+
+    padding: 30px;
+
+    margin-top: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+}
+
+
+input {
+
+    margin-top: 15px;
+
+    width: 100%;
+
+}
+
+
+button {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+
+button:hover {
+
+    background: #0d47a1;
+
+}
+
+
+#status {
+
+    margin-top: 15px;
+
+}
+
+
+.result-card {
+
+    display: none;
+
+}
+
+
+#summary {
+
+    white-space: pre-wrap;
+
+    line-height: 1.6;
+
+}

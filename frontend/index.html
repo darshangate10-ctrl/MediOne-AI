@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MediOne - Lab Report AI</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>MediOne</h1>
+
+    <p class="subtitle">
+        AI-Powered Lab Report Explanation
+    </p>
+
+    <div class="upload-card">
+
+        <h2>Upload Lab Report</h2>
+
+        <p>
+            Upload your PDF, JPG or PNG lab report.
+        </p>
+
+        <input
+            type="file"
+            id="reportFile"
+            accept=".pdf,.jpg,.jpeg,.png"
+        >
+
+        <button onclick="uploadReport()">
+            Analyze Report
+        </button>
+
+        <p id="status"></p>
+
+    </div>
+
+
+    <div id="result" class="result-card">
+
+        <h2>AI Report Summary</h2>
+
+        <div id="summary"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
